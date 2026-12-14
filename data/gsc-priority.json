@@ -1,12 +1,29 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "window_days": 28,
   "authors": [
+    {
+      "author": "宇野 千代",
+      "impressions": 1,
+      "clicks": 1
+    },
     {
       "author": "有馬 美季子",
       "impressions": 7,
       "clicks": 0
+    },
+    {
+      "author": "愁堂　れな",
+      "impressions": 3,
+      "clicks": 0
     }
   ],
-  "titles": []
+  "titles": [
+    {
+      "title": "【POD】就職氷河期世代の流儀 時代に適応し続けた人間の生存戦略エッセイ",
+      "author": "中田 和良",
+      "impressions": 1,
+      "clicks": 0
+    }
+  ]
 }
